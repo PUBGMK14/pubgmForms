@@ -50,6 +50,7 @@
       transition: background .3s, color .3s;
     }
 
+    /* ── TOPBAR ── */
     .topbar {
       background: var(--surface); border-bottom: 1px solid var(--bd);
       padding: 0 clamp(16px,4vw,36px); height: 54px;
@@ -76,11 +77,13 @@
     .icon-btn:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-bg); }
     .icon-btn svg { width: 14px; height: 14px; }
 
+    /* ── PAGE ── */
     .page {
       max-width: 860px; margin: 0 auto;
       padding: clamp(24px,5vw,48px) clamp(16px,4vw,36px) clamp(32px,6vw,64px);
     }
 
+    /* ── HERO ── */
     .hero { margin-bottom: 28px; animation: fadeUp .35s var(--ease) both; }
 
     .hero-eyebrow {
@@ -94,13 +97,32 @@
       font-size: clamp(20px,4vw,28px); font-weight: 700; color: var(--txt);
       letter-spacing: -.03em; line-height: 1.2; margin-bottom: 10px;
     }
+
     .hero-desc {
       font-size: 13px; color: var(--txt2); line-height: 1.8;
-      max-width: 500px; font-weight: 300;
+      max-width: 540px; font-weight: 300; margin-bottom: 14px;
     }
 
-    .divider { height: 1px; background: var(--bd); margin-bottom: 24px; animation: fadeUp .35s .1s var(--ease) both; }
+    /* ── NOTICE ── */
+    .notice {
+      display: flex; gap: 9px; align-items: flex-start;
+      background: var(--surface2); border: 1px solid var(--bd);
+      border-left: 2px solid var(--accent-bd);
+      border-radius: var(--radius-sm); padding: 11px 13px;
+      max-width: 540px;
+    }
+    .notice-txt {
+      font-size: 12px; color: var(--txt2); line-height: 1.9; font-weight: 400;
+    }
+    .notice-txt b { color: var(--txt); font-weight: 600; }
 
+    /* ── DIVIDER ── */
+    .divider {
+      height: 1px; background: var(--bd); margin-bottom: 24px;
+      animation: fadeUp .35s .1s var(--ease) both;
+    }
+
+    /* ── FORM CARD ── */
     .form-card {
       background: var(--surface); border: 1px solid var(--bd);
       border-radius: var(--radius-lg); overflow: hidden;
@@ -136,6 +158,7 @@
       height: clamp(580px,82vh,880px);
     }
 
+    /* ── FOOTER ── */
     .footer { margin-top: 24px; animation: fadeUp .35s .2s var(--ease) both; }
     .footer-copy { font-size: 11px; font-family: var(--mono); color: var(--txt3); }
 
@@ -187,9 +210,16 @@
       </div>
       <h1>당신의 의견이 게임을 바꿉니다</h1>
       <p class="hero-desc">
-        PUBG MOBILE을 더 나은 경험으로 만들기 위해 여러분의 소중한 의견을 수집합니다.
-        모든 응답은 게임 개선에 반영됩니다.
+        게임을 플레이하며 느낀 개선점이나 원하는 콘텐츠가 있다면 자유롭게 남겨주세요.
+        남겨주신 의견들은 정리 후 실제 피드백 및 설문 전달 과정에서 참고하여 전달될 예정입니다.
       </p>
+
+      <div class="notice">
+        <div class="notice-txt">
+          🙏 전달된 의견이 <b>반드시 반영되거나 즉시 변경되는 것은 아니며</b>,<br>
+          여러 단계의 검토 과정을 거치기 때문에 반영까지 다소 시간이 소요될 수 있는 점 양해 부탁드립니다.
+        </div>
+      </div>
     </section>
 
     <div class="divider"></div>
